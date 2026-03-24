@@ -20,6 +20,9 @@
 
 ### 2026 年
 - [26年Q1季度工作计划](https://github.com/LeaderrunTeam/pm/milestone/8)
+- [26年Q2季度工作计划](https://github.com/LeaderrunTeam/pm/milestone/9)
+- [26年Q3季度工作计划](https://github.com/LeaderrunTeam/pm/milestone/10)
+- [26年Q4季度工作计划](https://github.com/LeaderrunTeam/pm/milestone/11)
 
 ### 2025 年
 - [25年Q4季度工作计划](https://github.com/LeaderrunTeam/pm/milestone/7)
