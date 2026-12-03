@@ -18,6 +18,12 @@
 ## Milestones
 [All open](https://github.com/LeaderrunTeam/pm/milestones?with_issues=no)
 
+### 2027 年
+- [27年Q1季度工作计划](https://github.com/LeaderrunTeam/pm/milestone/12)
+- [27年Q2季度工作计划](https://github.com/LeaderrunTeam/pm/milestone/13)
+- [27年Q3季度工作计划](https://github.com/LeaderrunTeam/pm/milestone/14)
+- [27年Q4季度工作计划](https://github.com/LeaderrunTeam/pm/milestone/15)
+
 ### 2026 年
 - [26年Q1季度工作计划](https://github.com/LeaderrunTeam/pm/milestone/8)
 - [26年Q2季度工作计划](https://github.com/LeaderrunTeam/pm/milestone/9)
